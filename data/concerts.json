@@ -227,6 +227,24 @@
       "venue": "Komünite",
       "role": "FOH Engineer",
       "id": "bk-girls-in-airports-20261212"
+    },
+    {
+      "date": "2026-12-26",
+      "artist": "Zeynep Bastık",
+      "city": "İzmir",
+      "country": "TR",
+      "venue": "Optimum Well Works",
+      "role": "Monitor Engineer",
+      "id": "bk-zeynep-bastik-20261226"
+    },
+    {
+      "date": "2026-12-31",
+      "artist": "Zeynep Bastık",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Grand Tarabya",
+      "role": "Monitor Engineer",
+      "id": "bk-zeynep-bastik-20261231"
     }
   ]
 }
