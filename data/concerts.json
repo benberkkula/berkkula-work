@@ -175,7 +175,7 @@
     {
       "date": "2026-12-17",
       "artist": "Kaan Tangöze",
-      "city": "Tekirdağ",
+      "city": "Çorlu",
       "country": "TR",
       "venue": "Çorlu Kültür Merkezi",
       "role": "FOH Engineer",
@@ -218,6 +218,15 @@
       "venue": "Komünite",
       "role": "FOH Engineer",
       "id": "bk-isaiah-collier-20261119"
+    },
+    {
+      "date": "2026-12-12",
+      "artist": "Girls in Airports",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Komünite",
+      "role": "FOH Engineer",
+      "id": "bk-girls-in-airports-20261212"
     }
   ]
 }
