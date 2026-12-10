@@ -236,6 +236,33 @@
       "venue": "Grand Tarabya",
       "role": "Monitor Engineer",
       "id": "bk-zeynep-bastik-20261231"
+    },
+    {
+      "date": "2026-12-10",
+      "artist": "Zeynep Bastık",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Özel İş",
+      "role": "Monitor Engineer",
+      "id": "bk-zeynep-bastik-20261210"
+    },
+    {
+      "date": "2026-12-13",
+      "artist": "Emre Aydın",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Ataköy Marina Christmas Market",
+      "role": "FOH Engineer",
+      "id": "bk-emre-aydin-20261213"
+    },
+    {
+      "date": "2026-12-18",
+      "artist": "Zeynep Bastık",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Özel İş",
+      "role": "Monitor Engineer",
+      "id": "bk-zeynep-bastik-20261218"
     }
   ]
 }
