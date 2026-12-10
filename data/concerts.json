@@ -273,6 +273,51 @@
       "venue": "",
       "role": "Recording Engineer",
       "id": "bk-emre-aydin-recording-20261222"
+    },
+    {
+      "date": "2027-01-08",
+      "artist": "Duman",
+      "city": "Ankara",
+      "country": "TR",
+      "venue": "Congresium",
+      "role": "FOH Engineer",
+      "id": "bk-duman-20270108"
+    },
+    {
+      "date": "2027-01-16",
+      "artist": "Kaan Tangöze",
+      "city": "Manisa",
+      "country": "TR",
+      "venue": "Manisa Kongre Merkezi",
+      "role": "FOH Engineer",
+      "id": "bk-kaan-tangoze-20270116"
+    },
+    {
+      "date": "2027-01-17",
+      "artist": "Kaan Tangöze",
+      "city": "İzmir",
+      "country": "TR",
+      "venue": "Factory PSM",
+      "role": "FOH Engineer",
+      "id": "bk-kaan-tangoze-20270117"
+    },
+    {
+      "date": "2027-01-23",
+      "artist": "Ari Barokas",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Moda Sahnesi",
+      "role": "FOH Engineer",
+      "id": "bk-ari-barokas-20270123"
+    },
+    {
+      "date": "2027-01-29",
+      "artist": "Emre Aydın",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Volkswagen Arena",
+      "role": "FOH Engineer",
+      "id": "bk-emre-aydin-20270129"
     }
   ]
 }
