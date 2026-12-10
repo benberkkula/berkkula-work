@@ -263,6 +263,17 @@
       "venue": "Özel İş",
       "role": "Monitor Engineer",
       "id": "bk-zeynep-bastik-20261218"
+    },
+    {
+      "date": "2026-12-22",
+      "endDate": "2026-12-23",
+      "artist": "Emre Aydın",
+      "eventType": "recording",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "",
+      "role": "Recording Engineer",
+      "id": "bk-emre-aydin-recording-20261222"
     }
   ]
 }
