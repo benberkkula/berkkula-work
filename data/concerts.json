@@ -318,6 +318,24 @@
       "venue": "Volkswagen Arena",
       "role": "FOH Engineer",
       "id": "bk-emre-aydin-20270129"
+    },
+    {
+      "date": "2027-01-12",
+      "artist": "Brandee Younger",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Komünite",
+      "role": "FOH Engineer",
+      "id": "bk-brandee-younger-20270112"
+    },
+    {
+      "date": "2027-01-19",
+      "artist": "Zeynep Bastık",
+      "city": "Antalya",
+      "country": "TR",
+      "venue": "Özel İş",
+      "role": "Monitor Engineer",
+      "id": "bk-zeynep-bastik-20270119"
     }
   ]
 }
