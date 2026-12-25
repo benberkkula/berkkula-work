@@ -86,6 +86,16 @@
   ],
   "recordings": [
     {
+      "id": "duman-canli-kayitlar-besiktas-2019",
+      "year": 2026,
+      "displayDate": "2026",
+      "artist": "Duman",
+      "title": "Canlı Kayıtlar Beşiktaş 2019",
+      "type": "Live album",
+      "role": "Recording & Mixing Engineer",
+      "url": "https://open.spotify.com/album/7hxmRT85hQ6ZJ40sF3yr5X"
+    },
+    {
       "id": "ari-barokas-bu-toprak-senin",
       "year": 2022,
       "artist": "Ari Barokas",
