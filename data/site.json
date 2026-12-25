@@ -1,12 +1,12 @@
 {
   "latestMix": {
-    "title": "Altın Hızma",
-    "artist": "Batuhan Aydın & Jülide Özçelik",
-    "date": "2026-10-09",
+    "title": "Masalın İzi",
+    "artist": "Yiğit Ergün",
+    "date": "2026-12-25",
     "role": "Mixing",
-    "url": "https://www.youtube.com/watch?v=3y82hqlA2mA",
+    "url": "https://open.spotify.com/track/2RYRGg60dGzRaVeQDItTWc",
     "audioUrl": "",
-    "spotifyUrl": "https://open.spotify.com/track/6IXet4bhMDqmcWUEo53ABP?si=7bfe137034d44d41",
+    "spotifyUrl": "https://open.spotify.com/track/2RYRGg60dGzRaVeQDItTWc",
     "displayDate": "2026"
   },
   "projects": [
@@ -85,6 +85,17 @@
     }
   ],
   "recordings": [
+    {
+      "id": "yigit-ergun-masalin-izi",
+      "year": 2026,
+      "date": "2026-12-25",
+      "displayDate": "2026",
+      "artist": "Yiğit Ergün",
+      "title": "Masalın İzi",
+      "type": "Single",
+      "role": "Mixing",
+      "url": "https://open.spotify.com/album/4N6BMtvKZwDhPeOZZp0mtn"
+    },
     {
       "id": "duman-canli-kayitlar-besiktas-2019",
       "year": 2026,
