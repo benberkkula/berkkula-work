@@ -29,7 +29,7 @@ home = replaceBlock(home, 'projects', '<div class="credit-list" id="core-project
 home = replaceBlock(home, 'collaborations', '<p class="name-cloud" id="collab-list"></p>', `<p class="name-cloud" id="collab-list">${collabs}</p>`);
 writeFileSync(resolve(root, 'index.html'), home);
 let archive = readFileSync(resolve(root, 'recordings.html'), 'utf8');
-const records = [...data.recordings].sort((a,b) => String(b.date || b.year).localeCompare(String(a.date || a.year)) || String(a.artist || '').localeCompare(String(b.artist || '')));
+const records = [...data.recordings].sort((a,b) => (a.discographyOrder ?? Infinity) - (b.discographyOrder ?? Infinity) || String(b.date || b.year).localeCompare(String(a.date || a.year)) || String(a.artist || '').localeCompare(String(b.artist || '')));
 const rows = records.map(r => {
   const title = `${escape(r.artist)} — ${escape(r.title)}`;
   const link = r.url && /^https:\/\//.test(r.url) ? `<a href="${escape(r.url)}" target="_blank" rel="noopener noreferrer">${title}</a>` : title;
