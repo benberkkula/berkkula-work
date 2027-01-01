@@ -336,6 +336,15 @@
       "venue": "Özel İş",
       "role": "Monitor Engineer",
       "id": "bk-zeynep-bastik-20270119"
+    },
+    {
+      "date": "2027-01-15",
+      "artist": "Lara Di Lara",
+      "city": "İstanbul",
+      "country": "TR",
+      "venue": "Bina",
+      "role": "FOH Engineer",
+      "id": "bk-lara-di-lara-20270115"
     }
   ]
 }
